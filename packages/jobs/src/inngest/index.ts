@@ -108,6 +108,7 @@ import {
   purgeInactiveCompaniesFunction,
   recurringBillingFunction,
   revenueRecognitionProposalFunction,
+  saeCopyPullFunction,
   scheduleReplanWaveFunction,
   timesheetMissingTimeFunction,
   updateExchangeRatesFunction,
@@ -259,6 +260,7 @@ export const functions = [
   timesheetMissingTimeFunction,
   revenueRecognitionProposalFunction,
   recurringBillingFunction,
+  saeCopyPullFunction,
   // Integrations
   jiraSyncFunction,
   linearSyncFunction,

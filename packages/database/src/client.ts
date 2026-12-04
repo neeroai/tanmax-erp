@@ -132,6 +132,21 @@ export function localPoolerUrl(
   }
 }
 
+/**
+ * node-postgres reads `sslmode=require` as verify-full, and the Supabase
+ * pooler's certificate chains to Supabase's own root, so the URL the Supabase
+ * integration sets on Vercel failed every connection with "self-signed
+ * certificate in certificate chain". `uselibpqcompat=true` gives `sslmode`
+ * libpq's meaning, the one psql applies to the same URL: require = encrypted,
+ * not verified. A URL that already says `uselibpqcompat`, or asks for
+ * verification, is left as written.
+ */
+export function libpqSslModeUrl(url: string): string {
+  if (!/[?&]sslmode=require(&|$)/.test(url)) return url;
+  if (/[?&]uselibpqcompat=/.test(url)) return url;
+  return `${url}&uselibpqcompat=true`;
+}
+
 function createPostgresConnectionPool(connections: number): pg.Pool {
   // The names and order of @carbon/env's DATABASE_URL (this package cannot
   // import it): on Vercel the Supabase integration sets only POSTGRES_URL.
@@ -140,9 +155,11 @@ function createPostgresConnectionPool(connections: number): pg.Pool {
     process.env.POSTGRES_URL)!;
   // Hosted: Supavisor's transaction port. Local dev: `crbn`'s PgBouncer, so
   // session-state bugs show up before production.
-  const connectionPoolerUrl = url.includes("supabase.co")
-    ? url.replace("5432", "6543")
-    : localPoolerUrl(url);
+  const connectionPoolerUrl = libpqSslModeUrl(
+    url.includes("supabase.co")
+      ? url.replace("5432", "6543")
+      : localPoolerUrl(url)
+  );
   const pool = new pg.Pool({
     connectionString: connectionPoolerUrl,
     max: connections,

@@ -1,11 +1,11 @@
 {
   "kind": "carbon-company-backup",
   "version": 1,
-  "schemaVersion": "20261204110000",
+  "schemaVersion": "20261204122931",
   "sourceCompanyId": "schema-baseline",
   "sourceCompanyGroupId": null,
   "sourceCompanyName": null,
-  "exportedAt": "2026-12-04T08:18:18.775Z",
+  "exportedAt": "2026-12-04T12:42:55.353Z",
   "exportedBy": "schema-baseline",
   "label": "schema baseline",
   "includeStorage": "none",
@@ -2334,7 +2334,8 @@
         "orderChargeConcepts",
         "invoiceChargeConcepts",
         "invoicedOrderConcepts",
-        "advanceConcepts"
+        "advanceConcepts",
+        "copyCursor"
       ]
     },
     {

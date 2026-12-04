@@ -3,7 +3,7 @@
 // including ports, remain AGPLv3; serving them over a network requires releasing their source.
 
 import { describe, expect, it } from "vitest";
-import { localPoolerUrl } from "./client";
+import { libpqSslModeUrl, localPoolerUrl } from "./client";
 
 describe("localPoolerUrl", () => {
   const direct = "postgresql://postgres:postgres@localhost:54322/wt_a";
@@ -42,5 +42,25 @@ describe("localPoolerUrl", () => {
   it("treats a blank or missing pooler URL as unset", () => {
     expect(localPoolerUrl(direct, "")).toBe(direct);
     expect(localPoolerUrl(direct, undefined)).toBe(direct);
+  });
+});
+
+describe("libpqSslModeUrl", () => {
+  const base = "postgres://u.ref:p@aws-0.pooler.supabase.com:6543/postgres";
+
+  it("gives sslmode=require libpq's meaning: encrypted, not verified", () => {
+    expect(libpqSslModeUrl(`${base}?sslmode=require&supa=base-pooler.x`)).toBe(
+      `${base}?sslmode=require&supa=base-pooler.x&uselibpqcompat=true`
+    );
+  });
+
+  it.each([
+    base,
+    `${base}?sslmode=disable`,
+    `${base}?sslmode=verify-full`,
+    `${base}?sslmode=require&uselibpqcompat=true`,
+    `${base}?uselibpqcompat=false&sslmode=require`
+  ])("leaves %s as written", (url) => {
+    expect(libpqSslModeUrl(url)).toBe(url);
   });
 });

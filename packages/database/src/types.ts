@@ -76258,6 +76258,7 @@ export type Database = {
           active: boolean
           advanceConcepts: number[]
           companyId: string
+          copyCursor: Json | null
           createdAt: string
           createdBy: string
           databaseName: string
@@ -76276,6 +76277,7 @@ export type Database = {
           active?: boolean
           advanceConcepts?: number[]
           companyId: string
+          copyCursor?: Json | null
           createdAt?: string
           createdBy?: string
           databaseName: string
@@ -76294,6 +76296,7 @@ export type Database = {
           active?: boolean
           advanceConcepts?: number[]
           companyId?: string
+          copyCursor?: Json | null
           createdAt?: string
           createdBy?: string
           databaseName?: string
@@ -126144,6 +126147,17 @@ export type Database = {
       sae_order_cancelled: {
         Args: { p_company_id: string; p_sae_key: string; p_source_id: string }
         Returns: string
+      }
+      sae_pull_from_copy: {
+        Args: {
+          p_batch?: number
+          p_company_id: string
+          p_lag?: string
+          p_max_rows?: number
+          p_source_id: string
+          p_tables: string[]
+        }
+        Returns: Json
       }
       sae_read_back: {
         Args: { p_line_count: number; p_row: Json }
