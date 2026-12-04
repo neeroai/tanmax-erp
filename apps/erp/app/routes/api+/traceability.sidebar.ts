@@ -1,0 +1,25 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Carbon (github.com/crbnos/carbon). Modified or adapted versions of this file,
+// including ports, remain AGPLv3; serving them over a network requires releasing their source.
+
+import { authorize } from "@carbon/auth/auth.server";
+import type { LoaderFunctionArgs } from "react-router";
+import { fetchActivityStepRecords } from "~/modules/inventory/inventory.service";
+
+export async function loader({ request }: LoaderFunctionArgs) {
+  const { client, companyId } = await authorize(
+    request,
+    { "inventory.traceability": "View" },
+    { bypassRls: true }
+  );
+
+  const url = new URL(request.url);
+  const activityId = url.searchParams.get("activityId");
+
+  return Response.json({
+    activityId,
+    stepRecords: activityId
+      ? await fetchActivityStepRecords(client, activityId, companyId)
+      : []
+  });
+}

@@ -1,0 +1,1466 @@
+{
+  "@tanmax/plataforma/issue-sync": {
+    "default": false,
+    "names": {
+      "SyncedEntityType": "type",
+      "LinkSyncSchema": "value",
+      "syncedEntities": "value",
+      "syncedEntityParentId": "value",
+      "isSyncedEntityType": "value",
+      "syncedEntityPermissions": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/jira": {
+    "default": false,
+    "names": {
+      "JiraIssueType": "type",
+      "JiraProject": "type",
+      "JiraUser": "type",
+      "JiraIssueMappingSchema": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/linear": {
+    "default": false,
+    "names": {
+      "LinearTeam": "type",
+      "LinearUser": "type",
+      "LinearIssueSchema": "value",
+      "LinearIssue": "type",
+      "mapLinearStatusToCarbonStatus": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma": {
+    "default": false,
+    "names": {
+      "hasOnshapeIntegration": "value",
+      "IntegrationID": "type",
+      "getIntegrationConfigById": "value",
+      "StandardFieldId": "type",
+      "everyPushTargets": "value",
+      "OnshapeLogo": "value",
+      "getIntegrationIdsByRole": "value",
+      "integrations": "value",
+      "DescriptionModes": "type",
+      "ItemEdit": "type",
+      "ItemFieldSnapshot": "type",
+      "MappedRowPlan": "type",
+      "OnshapeBomNode": "type",
+      "OnshapePushDefaults": "type",
+      "OwnedFieldChange": "type",
+      "PartPlan": "type",
+      "PartPlanRow": "type",
+      "PlanCustomField": "type",
+      "PlanCustomFieldDefinition": "type",
+      "PlanItemRow": "type",
+      "PropertyMapEntry": "type",
+      "ProposedItem": "type",
+      "ReleasePlanItem": "type",
+      "StandardFieldWriter": "type",
+      "assemblyAssetRows": "value",
+      "BOM_LINE_FIELDS": "value",
+      "bomAssemblySources": "value",
+      "bomLineItemType": "value",
+      "CUSTOM_FIELD_TYPE_LABELS": "value",
+      "changeNoticeDescriptionJson": "value",
+      "createdItemExtras": "value",
+      "defaultUnitOfMeasureCode": "value",
+      "externalIdForAssembly": "value",
+      "externalIdForBomLine": "value",
+      "externalIdForPart": "value",
+      "flattenNodes": "value",
+      "IDENTITY_FIELDS": "value",
+      "IntegrationHealthcheckResult": "type",
+      "ITEM_METHOD_TYPES": "value",
+      "ITEM_REPLENISHMENT_SYSTEMS": "value",
+      "ITEM_TRACKING_TYPES": "value",
+      "isModelReleaseItem": "value",
+      "MAPPABLE_VALUE_TYPES": "value",
+      "MAPPING_MODES": "value",
+      "mappedFieldValues": "value",
+      "mergeChangeNoticeEdit": "value",
+      "mergeCustomFieldValues": "value",
+      "mergeEditsForCreates": "value",
+      "mergeExistingItemEdits": "value",
+      "normalizeConfiguration": "value",
+      "pickAdoptTarget": "value",
+      "pickBomChildRow": "value",
+      "pickReuseRow": "value",
+      "pickRevisionBase": "value",
+      "picksCredentialFreeEmail": "value",
+      "proposeItem": "value",
+      "reconcilePushDefaults": "value",
+      "releaseBomKey": "value",
+      "resolveIntegrationSecrets": "value",
+      "STANDARD_FIELD_IDS": "value",
+      "splitSecrets": "value",
+      "standardField": "value",
+      "standardSourceErrors": "value",
+      "targetKey": "value",
+      "translationErrors": "value",
+      "Integration": "type",
+      "IntegrationAction": "type",
+      "IntegrationSetting": "type",
+      "IntegrationSettingGroup": "type",
+      "IntegrationSettingOption": "type",
+      "SyncProviderCapabilities": "type",
+      "resolveCapabilities": "value",
+      "QuickInstallConnector": "type",
+      "StripeConnect": "value",
+      "OnshapeGovernment": "value",
+      "ONSHAPE_PROPERTIES": "value",
+      "onshapePropertyField": "value",
+      "Onshape": "value",
+      "OnshapePropertyValue": "type",
+      "bomColumnIds": "value",
+      "parseDescriptionModes": "value",
+      "parsePropertyMap": "value",
+      "OnshapePanelMe": "type",
+      "PlanMappingContext": "type",
+      "StandardSources": "type",
+      "assemblyCurrentFileRows": "value",
+      "buildAssemblyPlan": "value",
+      "describeBomPayload": "value",
+      "identityValue": "value",
+      "missingBomColumnsMessage": "value",
+      "parseBomTree": "value",
+      "parseProperties": "value",
+      "rowDrawingKey": "value",
+      "sourceLabel": "value",
+      "withAssemblyDrawings": "value",
+      "withCurrentFiles": "value",
+      "withoutProperties": "value",
+      "PlanMappingRow": "type",
+      "buildPartPlan": "value",
+      "hasIdentityOverride": "value",
+      "mapsPartProperties": "value",
+      "withIdentitySources": "value",
+      "buildReleasePlan": "value",
+      "drawingModels": "value",
+      "groupRevisionsIntoReleases": "value",
+      "releaseSources": "value",
+      "ReleaseCarbonItemRow": "type",
+      "releaseDrawingFileName": "value",
+      "resolveReleaseStates": "value",
+      "PanelAssemblyLineInput": "type",
+      "PanelItemRow": "type",
+      "buildAssemblyLineStatuses": "value",
+      "buildPartStatuses": "value",
+      "QuickBooks": "value",
+      "Ramp": "value",
+      "Xero": "value",
+      "PANEL_SESSION_MESSAGE": "value",
+      "OnshapePanel": "value",
+      "parsePanelContext": "value",
+      "withEmailDelivery": "value",
+      "getIntegrationsByRole": "value",
+      "Email": "value",
+      "emailSettingsForm": "value",
+      "Gmail": "value",
+      "picksServerMail": "value",
+      "resolveIntegrationTopology": "value",
+      "quickInstallConnectors": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/onshape/integration-id": {
+    "default": false,
+    "names": {
+      "ONSHAPE_PANEL_INTEGRATION_IDS": "value",
+      "ONSHAPE_V2_INTEGRATION_ID": "value",
+      "OnshapeOAuthIntegrationId": "type"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/approvals": {
+    "default": false,
+    "names": {
+      "ApprovalDecision": "type",
+      "approvalDecisionValidator": "value",
+      "DocumentApprovalState": "type",
+      "ApprovalRequest": "type",
+      "approvalRuleValidator": "value",
+      "ApprovalDocumentType": "type"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/plan": {
+    "default": false,
+    "names": {
+      "GateSpec": "type",
+      "planMeetsRequirement": "value",
+      "resolveRequirement": "value",
+      "defaultUpgradeMessage": "value",
+      "isIntegrationWhitelisted": "value",
+      "isIntegrationComingSoon": "value",
+      "Feature": "type"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/entitlements.server": {
+    "default": false,
+    "names": {
+      "EntitlementError": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/indirect-rates": {
+    "default": false,
+    "names": {
+      "burdenSettingsValidator": "value",
+      "indirectBaseTypes": "value",
+      "indirectPoolAccountValidator": "value",
+      "indirectPoolTypes": "value",
+      "indirectRateEntryValidator": "value",
+      "indirectRatesFieldErrors": "value",
+      "ICE_SCHEDULES": "value",
+      "indirectPoolValidator": "value",
+      "contractRateCeilingValidator": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/indirect-rates.server": {
+    "default": false,
+    "names": {
+      "runIndirectRatePeriod": "value",
+      "updateBurdenSettings": "value",
+      "deleteIndirectPool": "value",
+      "deleteIndirectPoolAccount": "value",
+      "getIndirectPool": "value",
+      "getIndirectPools": "value",
+      "getIndirectRateRuns": "value",
+      "getIndirectRates": "value",
+      "runFinalTrueUp": "value",
+      "setIndirectRate": "value",
+      "upsertIndirectPool": "value",
+      "upsertIndirectPoolAccount": "value",
+      "buildIceSchedule": "value",
+      "INDIRECT_POOL_BASE_PROJECT_ACCOUNT": "value",
+      "getIndirectExpenseStatement": "value",
+      "getContractRateCeilings": "value",
+      "deleteContractRateCeiling": "value",
+      "upsertContractRateCeiling": "value",
+      "getBurdenSettings": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/project-control.server": {
+    "default": false,
+    "names": {
+      "closeEarnedValuePeriod": "value",
+      "resumeWork": "value",
+      "stopWork": "value",
+      "updateProjectControlSettings": "value",
+      "updateElementEarnedValue": "value",
+      "checkBudgetAvailability": "value",
+      "checkTimesheetBudget": "value",
+      "formatBudgetCheckMessage": "value",
+      "buildAcwpExport": "value",
+      "getEarnedValue": "value",
+      "getEarnedValueSnapshots": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/plan.server": {
+    "default": false,
+    "names": {
+      "companyHasFeature": "value",
+      "hasIntegrationEarlyAccess": "value",
+      "getPlan": "value",
+      "requireFeature": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/project-revenue.server": {
+    "default": false,
+    "names": {
+      "projectRevenueSynthesizers": "value",
+      "generateCostPlusItems": "value",
+      "requireProjectRevenueEntitlement": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/BurdenSettingsForm": {
+    "default": true,
+    "names": {
+      "default": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/IceExport": {
+    "default": false,
+    "names": {
+      "default": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/IndirectExpenseStatement": {
+    "default": false,
+    "names": {
+      "IndirectExpenseStatementLine": "type",
+      "default": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/IndirectPoolAccounts": {
+    "default": false,
+    "names": {
+      "IndirectPoolAccountRow": "type",
+      "default": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/IndirectPoolForm": {
+    "default": false,
+    "names": {
+      "default": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/IndirectPoolsTable": {
+    "default": false,
+    "names": {
+      "default": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/IndirectRateRuns": {
+    "default": false,
+    "names": {
+      "IndirectRateRunRow": "type",
+      "LockedPeriod": "type",
+      "default": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/IndirectRatesGrid": {
+    "default": false,
+    "names": {
+      "default": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/IndirectRatesUpgradeOverlay": {
+    "default": false,
+    "names": {
+      "default": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/IndirectRates/SetIndirectRateModal": {
+    "default": false,
+    "names": {
+      "default": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/mcp": {
+    "default": false,
+    "names": {
+      "createDocSearch": "value",
+      "createCatalogSearch": "value",
+      "McpServerDeps": "type",
+      "collectFieldNames": "value",
+      "createNameComparator": "value",
+      "expandQueryTerm": "value",
+      "splitWords": "value",
+      "closestToolNames": "value",
+      "deriveNameDescription": "value",
+      "formatParamSummary": "value",
+      "formatSchemaType": "value",
+      "formatSearchResults": "value",
+      "formatToolDescription": "value",
+      "getServerInstructions": "value",
+      "MCP_DEFAULT_LIMIT": "value",
+      "paginatingSibling": "value",
+      "searchLineDescription": "value",
+      "formatMcpResult": "value",
+      "MCP_MAX_CHARS": "value",
+      "MCP_MAX_ROWS": "value",
+      "pageMcpListResult": "value",
+      "projectFields": "value",
+      "stripNulls": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/rules.server": {
+    "default": false,
+    "names": {
+      "dedupeViolations": "value",
+      "evaluateSalesRuleLines": "value",
+      "isBlocked": "value",
+      "resolveSalesOrderShipTo": "value",
+      "evaluateLinesForSurface": "value",
+      "evaluateSalesRulesForSalesDocument": "value",
+      "resolveSalesInvoiceShipTo": "value",
+      "deleteEnforcementRule": "value",
+      "assignSalesRule": "value",
+      "unassignSalesRule": "value",
+      "upsertEnforcementRule": "value",
+      "getStorageRulesDataForTarget": "value",
+      "assignStorageRule": "value",
+      "unassignStorageRule": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/rules": {
+    "default": false,
+    "names": {
+      "useRuleViolations": "value",
+      "getSalesRuleAssignmentsForItem": "value",
+      "getSalesRulesList": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/approvals.server": {
+    "default": false,
+    "names": {
+      "isCompanyAdmin": "value",
+      "getCompanyAdminIds": "value",
+      "hasPendingApproval": "value",
+      "pendingApprovalDocumentIds": "value",
+      "approveRequest": "value",
+      "canApproveRequest": "value",
+      "cancelApprovalRequest": "value",
+      "createApprovalRequest": "value",
+      "getApprovalRuleByAmount": "value",
+      "getApproverUserIdsForRule": "value",
+      "getLatestApprovalRequestForDocument": "value",
+      "isApprovalRequired": "value",
+      "rejectRequest": "value",
+      "getLowerTierApproverUserIds": "value",
+      "getDocumentApproval": "value",
+      "getApprovalRulesForApprover": "value",
+      "canCancelRequest": "value",
+      "getPendingApprovalsForApprover": "value",
+      "deleteApprovalRule": "value",
+      "getApprovalRuleById": "value",
+      "getApprovalRules": "value",
+      "upsertApprovalRule": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/contract-financing.server": {
+    "default": false,
+    "names": {
+      "linkFinancingPayment": "value",
+      "markFinancingRequestsPaid": "value",
+      "getFinancingRequest": "value",
+      "approveFinancingRequest": "value",
+      "financingRefusal": "value",
+      "overrideRequestLine": "value",
+      "submitFinancingRequest": "value",
+      "withdrawFinancingRequest": "value",
+      "addFinancingRate": "value",
+      "completePbpEvent": "value",
+      "createFinancingRequest": "value",
+      "getContractFinancing": "value",
+      "upsertContractFinancing": "value",
+      "upsertPbpEvent": "value",
+      "getExpectedLiquidation": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/accounting": {
+    "default": false,
+    "names": {
+      "createMappingService": "value",
+      "getUnmappedRequiredAccounts": "value",
+      "getUnmappedTaxCodes": "value",
+      "JOURNAL_ENTRY_SOURCE_TYPES": "value",
+      "loadReverseChargeCodeIds": "value",
+      "POSTING_POLICY": "value",
+      "suggestAccountMatchesWithAI": "value",
+      "upsertAccountMappings": "value",
+      "upsertDimensionValueMapping": "value",
+      "upsertTaxCodeMappings": "value",
+      "validateDimensionSlots": "value",
+      "buildRilletFieldTarget": "value",
+      "buildXeroTrackingTarget": "value",
+      "getAccountingIntegration": "value",
+      "getProviderIntegration": "value",
+      "getSyncOperationTransitionError": "value",
+      "isAccountingSyncEnabled": "value",
+      "ProviderID": "value",
+      "QBO_DIMENSION_TARGET_CLASS": "value",
+      "QBO_DIMENSION_TARGET_DEPARTMENT": "value",
+      "QboProvider": "type",
+      "RilletProvider": "type",
+      "SYNC_OPERATION_ALLOWED_TRANSITIONS": "value",
+      "SyncOperationStatusSchema": "value",
+      "TaxRateOption": "type",
+      "toXeroTaxRateOptions": "value",
+      "XERO_MAX_JOURNAL_DIMENSION_SLOTS": "value",
+      "XeroProvider": "type",
+      "PostingSourceFamily": "type",
+      "getSyncOperations": "value",
+      "getSyncOperationsExportPage": "value",
+      "SyncOperationCursor": "type",
+      "SyncOperationExportRow": "type",
+      "metadataOnConnect": "value",
+      "ProviderIntegrationMetadata": "type",
+      "connectedOrganizationId": "value",
+      "buildQboPaymentSyncChange": "value",
+      "parseStoredCredentials": "value",
+      "getRilletPaymentSyncEntityId": "value",
+      "verifyRilletWebhookSignature": "value",
+      "AccountingEntity": "type",
+      "AccountingSyncPayload": "type",
+      "getXeroBillPaymentSyncEntityId": "value",
+      "getXeroPaymentSyncEntityId": "value",
+      "isTrialBalanceProvider": "value",
+      "isTrialBalancePullError": "value",
+      "pullTrialBalanceFromProvider": "value",
+      "buildDimensionValueMappingEntityId": "value",
+      "buildTaxCodeMappingEntityId": "value",
+      "computeUnmappedTaxCodes": "value",
+      "getAccountMappings": "value",
+      "getAccountsBlockingSync": "value",
+      "getDimensionValueMappings": "value",
+      "getFullChartMappableAccounts": "value",
+      "getTaxCodeMappings": "value",
+      "getUnmappedPostingAccounts": "value",
+      "getUnmappedSlottedDimensionValues": "value",
+      "loadAccountDefaultAccountIds": "value",
+      "loadTaxCodeUsage": "value",
+      "matchAccountsByCode": "value",
+      "matchDimensionValuesByName": "value",
+      "matchTaxCodesByRate": "value",
+      "NO_TAX_CODE_FALLBACK_PROVIDERS": "value",
+      "NO_TAX_CODE_MAPPING_ID": "value",
+      "// Aliased: the PostingSyncSettings component is imported below.\n  type PostingSyncSettings": "value",
+      "resolveDimensionValueLabels": "value",
+      "resolvePostingSyncSettings": "value",
+      "SyncOperation": "type",
+      "SyncOperationStatus": "type",
+      "selectRequiredMappingAccountIds": "value",
+      "selectUnmappedRequiredAccounts": "value",
+      "unmappedNoTaxCodeDirections": "value",
+      "qboSyncerRegistry": "value",
+      "REQUIRED_SYNC_SUBSCRIPTIONS": "value",
+      "rilletSyncerRegistry": "value",
+      "SpendProviderID": "value",
+      "SyncerRegistry": "type",
+      "SyncProviderID": "type",
+      "xeroSyncerRegistry": "value",
+      "AccountingEntityType": "type",
+      "AccountingAuthError": "value",
+      "aggregateJournalEntriesForDate": "value",
+      "claimPendingOperations": "value",
+      "completeOperation": "value",
+      "enqueueSyncOperation": "value",
+      "failOperation": "value",
+      "getPostingSyncSourceTypeSkipReason": "value",
+      "JournalEntrySyncError": "value",
+      "JournalEntrySyncer": "type",
+      "mapJournalEntryToManualJournal": "value",
+      "PostingSyncSettings": "type",
+      "parseJournalEntrySyncEntityId": "value",
+      "RatelimitError": "value",
+      "runJournalEntryPreflight": "value",
+      "SyncContext": "type",
+      "SyncFactory": "value",
+      "AccountingProvider": "type",
+      "providerSupportsMasterDataImport": "value",
+      "SyncDirection": "type",
+      "ensureProviderSubscriptions": "value",
+      "PAYMENT_PUSH_PROVIDERS": "value",
+      "findPaymentCompositesByRemoteId": "value",
+      "ProviderChange": "type",
+      "providerSupportsIncrementalPull": "value",
+      "fetchRemoteJournalTotals": "value",
+      "getJournalEntrySyncEntityId": "value",
+      "RemoteJournalTotals": "type",
+      "toDebitSignedAmount": "value",
+      "toPostingDateString": "value",
+      "resolveSyncConfig": "value",
+      "BatchSyncResult": "type",
+      "CHARGE_CREDIT_PROVIDERS": "value",
+      "ChargePolicyInput": "type",
+      "getJournalPostingPolicyDecision": "value",
+      "insertTerminalSyncOperation": "value",
+      "isJournalEntrySyncFailure": "value",
+      "netJournalLinesPerAccount": "value",
+      "resolveMemoJournalPartyFromClient": "value",
+      "SYNC_OPERATION_STALE_IN_FLIGHT_MS": "value",
+      "SyncOperationDirection": "type",
+      "SyncOperationTrigger": "type",
+      "SyncProvider": "type",
+      "SyncResult": "type",
+      "skipOperation": "value",
+      "NormalizedPayment": "type",
+      "upsertLocalPaymentDraft": "value",
+      "clearResolvedSyncOperations": "value",
+      "CHARGE_NATIVE_VOID_PROVIDERS": "value",
+      "GlobalSyncConfig": "type",
+      "MEMO_NATIVE_VOID_PROVIDERS": "value",
+      "REIMBURSEMENT_NATIVE_VOID_PROVIDERS": "value",
+      "SyncEntityType": "type",
+      "transitionOperation": "value",
+      "AccountingSyncSchema": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/audit.server": {
+    "default": false,
+    "names": {
+      "insertAuditLogEntries": "value",
+      "disableAuditLog": "value",
+      "enableAuditLog": "value",
+      "getArchiveDownloadUrl": "value",
+      "getEntityAuditLog": "value",
+      "isAuditLogEnabled": "value",
+      "syncAuditSubscriptions": "value",
+      "getGlobalAuditLog": "value",
+      "getAuditLogArchives": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/approvals/document.server": {
+    "default": false,
+    "names": {
+      "cancelPendingApprovals": "value",
+      "decideApprovalRequest": "value",
+      "openApprovalRequests": "value",
+      "getDocumentApprovalState": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/onshape": {
+    "default": false,
+    "names": {
+      "onShapeDataValidator": "value",
+      "ONSHAPE_V2_INTEGRATION_ID": "value",
+      "DraftCandidate": "type",
+      "ManualLineRow": "type",
+      "MappedLineRow": "type",
+      "ReleaseExportSelection": "type",
+      "StoredAssemblyPlan": "type",
+      "StoredReleasePlan": "type",
+      "chunkFilterValues": "value",
+      "DRAFT_MARKER_ENTITY_TYPE": "value",
+      "exchangeOnshapeAuthorizationCode": "value",
+      "getConflictingOnshapeConnection": "value",
+      "loadActiveMakeMethods": "value",
+      "loadMethodLineOwnership": "value",
+      "loadPartCustomFieldDefinitions": "value",
+      "loadPlanOptions": "value",
+      "loadReusableDrafts": "value",
+      "ONSHAPE_OAUTH_SCOPES": "value",
+      "OnshapeOAuthIntegrationId": "type",
+      "pairOwnedCopiedLines": "value",
+      "peekPanelPlan": "value",
+      "releaseExportSelection": "value",
+      "selectInBatches": "value",
+      "takePanelPlan": "value",
+      "ONSHAPE_V2_GOVERNMENT_INTEGRATION_ID": "value",
+      "getOnshapeClient": "value",
+      "OnshapeDocument": "type",
+      "OnshapeElementType": "value",
+      "OnshapeWVMType": "value",
+      "getOnshapeIntegration": "value",
+      "getOnshapePanelIntegration": "value",
+      "onshapeFailure": "value",
+      "createPanelPlan": "value",
+      "loadPlanMapping": "value",
+      "loadReleasedRevisions": "value",
+      "loadStandardSources": "value",
+      "readAssemblyDrawings": "value",
+      "withRefusedMethods": "value",
+      "ONSHAPE_INTEGRATION_IDS": "value",
+      "getOnshapePanelOrigin": "value",
+      "isOnshapeCustomerAppIntegrationId": "value",
+      "isOnshapeIntegrationId": "value",
+      "ONSHAPE_GOVERNMENT_INTEGRATION_ID": "value",
+      "OnshapeClient": "type",
+      "settleBefore": "value",
+      "WorkspaceSourceStates": "type",
+      "DrawingAssemblyElement": "type",
+      "DrawingSource": "type",
+      "DrawingTarget": "type",
+      "OnshapeDrawing": "type",
+      "readDocumentDrawings": "value",
+      "readDrawingReferences": "value",
+      "tieDrawings": "value",
+      "OnshapeApiError": "value",
+      "OnshapeTranslation": "type",
+      "OnshapeAssetTooLargeError": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/forecast.server": {
+    "default": false,
+    "names": {
+      "deleteDemandProjections": "value",
+      "upsertDemandProjections": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/pegging.server": {
+    "default": false,
+    "names": {
+      "planningGroupMrpDeps": "value",
+      "upsertPlanningGroup": "value",
+      "createManualPeg": "value"
+    },
+    "ns": true
+  },
+  "apps/erp/app/modules/production/ui/MachineTime/machine-time-filters": {
+    "default": false,
+    "names": {
+      "MachineTimeListFilters": "type",
+      "machineTimeQueueKeyset": "value",
+      "parseMachineTimeListFilters": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/project-control": {
+    "default": false,
+    "names": {
+      "elementEarnedValueValidator": "value",
+      "projectControlSettingsValidator": "value",
+      "stopWorkValidator": "value",
+      "BudgetCheckInput": "type",
+      "BudgetCheckResult": "type",
+      "stopWorkEnd": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/projects/ui/Costs/ProjectBurdenByPool": {
+    "default": true,
+    "names": {
+      "ProjectBurdenPoolRow": "type"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/projects/ui/Element/ElementEarnedValue": {
+    "default": true,
+    "names": {},
+    "ns": false
+  },
+  "apps/erp/app/modules/projects/ui/Project/StopWorkModal": {
+    "default": true,
+    "names": {},
+    "ns": false
+  },
+  "apps/erp/app/modules/projects/ui/Project/ProjectControlSettings": {
+    "default": true,
+    "names": {},
+    "ns": false
+  },
+  "@tanmax/plataforma/notifications": {
+    "default": false,
+    "names": {
+      "notifyIssueCreated": "value",
+      "notifyIssueStatusChanged": "value",
+      "notifyTaskStatusChanged": "value",
+      "CompanyIntegration": "type",
+      "notifyTaskAssigned": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/sales/ui/Contracts/ContractRateCeilings": {
+    "default": true,
+    "names": {
+      "CeilingPool": "type",
+      "ContractRateCeiling": "type"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/api-keys.server": {
+    "default": false,
+    "names": {
+      "deleteApiKey": "value",
+      "saveApiKey": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/console.server": {
+    "default": false,
+    "names": {
+      "updateConsoleSetting": "value",
+      "generateConsolePin": "value",
+      "setEmployeePin": "value",
+      "isConsoleModeEnabledForCompany": "value",
+      "verifyEmployeePin": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/hooks.server": {
+    "default": false,
+    "names": {
+      "getIntegrationServerHooks": "value",
+      "ensureOnshapeReleaseWebhook": "value",
+      "onshapeConnectionHasWriteScope": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/integrations/connections": {
+    "default": false,
+    "names": {
+      "disconnectConnection": "value",
+      "readConnection": "value",
+      "renameConnection": "value",
+      "connectionsHealthy": "value",
+      "needsReconnect": "value",
+      "readConnections": "value",
+      "connectionUsable": "value",
+      "IntegrationConnection": "type",
+      "usableConnections": "value",
+      "ConnectionAccountMismatchError": "value",
+      "ConnectionAccountUnverifiedError": "value",
+      "ConnectionNameTakenError": "value",
+      "ConnectionWorkspaceTakenError": "value",
+      "createConnection": "value",
+      "exchangeAuthorizationCode": "value",
+      "TOKEN_REQUEST_TIMEOUT_MS": "value",
+      "OAuth2RefreshConfig": "type",
+      "ConnectionRefreshTimeoutError": "value",
+      "ConnectionRevokedError": "value",
+      "ConnectionSecretUnavailableError": "value",
+      "missingScopes": "value",
+      "resolveConnectionAuth": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/oee": {
+    "default": false,
+    "names": {
+      "OeeDevice": "type",
+      "OeeProvider": "type",
+      "OeeStateChange": "type",
+      "MachineState": "type",
+      "machineTimeRefusal": "value",
+      "planMachineTime": "value",
+      "OeeProviderUnavailableError": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/oee.server": {
+    "default": false,
+    "names": {
+      "deleteWorkCenterDevice": "value",
+      "upsertWorkCenterDevice": "value",
+      "getOeeProvider": "value",
+      "assignUnattributedMachineTime": "value",
+      "dismissUnattributedMachineTime": "value",
+      "repairOeeWebhook": "value",
+      "postEndedMachineEvents": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/permission-grants": {
+    "default": false,
+    "names": {
+      "subjectGates": "value",
+      "SUBJECT_RULES": "value",
+      "ACCESS_READER_GATE": "value",
+      "accessSubject": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/permissions.server": {
+    "default": false,
+    "names": {
+      "grantWriteRefusal": "value",
+      "adminRemovalRefusal": "value",
+      "adminTypeChangeRefusal": "value",
+      "deleteEmployeeType": "value",
+      "subjectEntitlement": "value",
+      "AccessChange": "type",
+      "saveEmployeeType": "value",
+      "writeAccessGrants": "value",
+      "isCompanyAdmin": "value",
+      "adminsAmong": "value",
+      "updatePermissions": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/two-factor.server": {
+    "default": false,
+    "names": {
+      "updateRequireMfaSetting": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/onshape.server": {
+    "default": false,
+    "names": {
+      "isOnshapeOAuthIntegrationId": "value",
+      "loadOnshapeOAuthConfig": "value",
+      "patchOnshapeOAuthGrant": "value",
+      "patchOnshapeSettings": "value",
+      "beginOnshapeAuthorization": "value",
+      "readAssemblyProperties": "value",
+      "readPartProperties": "value",
+      "getConfiguredOnshapePanelOrigin": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/onshape/panel-session.server": {
+    "default": false,
+    "names": {
+      "panelCompanyChoices": "value",
+      "authorizePanel": "value",
+      "deletePanelSession": "value",
+      "panelSessionTokenFromRequest": "value",
+      "switchPanelSessionCompany": "value",
+      "createPanelSession": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/ramp.server": {
+    "default": false,
+    "names": {
+      "patchRampSettings": "value",
+      "buildRampClient": "value",
+      "exchangeRampOAuthCode": "value",
+      "isRampSeatConflict": "value",
+      "patchRampOAuthCredentials": "value",
+      "resolveConnectedProviderName": "value",
+      "completeWebhookVerification": "value",
+      "getRampIntegration": "value",
+      "RampWebhookEventSchema": "value",
+      "verifyRampWebhookSignature": "value",
+      "confirmSyncs": "value",
+      "RampBill": "type",
+      "RampClient": "type",
+      "codeSelections": "value",
+      "resolveRampSupplier": "value",
+      "RampTransaction": "type",
+      "normalizeRampTransactionAmount": "value",
+      "RampCashback": "type",
+      "RampTransfer": "type",
+      "resolveMerchantSupplier": "value",
+      "scaleLinesToTotal": "value",
+      "RampBillPayment": "type",
+      "RampIntegrationMetadata": "type",
+      "isRampInboundFamilyEnabled": "value",
+      "RampInboundFamily": "type",
+      "RampReimbursement": "type",
+      "patchRampCursor": "value",
+      "RampRepayment": "type",
+      "scaleRepaymentLines": "value",
+      "buildRampIdempotencyKey": "value",
+      "parseVerifiedRampMinorAmount": "value",
+      "rampMinorAmountToMajor": "value",
+      "validateRampCurrencyDecimals": "value",
+      "validateRampExchangeRate": "value",
+      "pushChartOfAccounts": "value",
+      "pushCostCenters": "value",
+      "pushProjects": "value",
+      "RampProvider": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/sync": {
+    "default": false,
+    "names": {
+      "resolveCapabilities": "value",
+      "LEDGER_FAMILY_KEYS": "value",
+      "LedgerFamilyKey": "type",
+      "asCarbonOwnedSettings": "value",
+      "applyLedgerDelegation": "value",
+      "EffectivePostingSyncSettings": "type",
+      "IntegrationTopology": "type",
+      "buildIntegrationTopology": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/integrations/connect": {
+    "default": false,
+    "names": {
+      "IntegrationConnectError": "value",
+      "startIntegrationConnect": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/mount": {
+    "default": false,
+    "names": {
+      "MOUNT_PUBLISH_ACTION_IDS": "value",
+      "MountEntityType": "type",
+      "MountPublishRecord": "type",
+      "parseMountPublishRecords": "value",
+      "publishNeedsAttention": "value",
+      "MOUNT_INTEGRATION_ID": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/issue-sync.server": {
+    "default": false,
+    "names": {
+      "linkExistingIssue": "value",
+      "linkNewIssue": "value",
+      "deleteLinks": "value",
+      "pushRecords": "value",
+      "applyIssue": "value",
+      "ensureIssueSyncSubscriptions": "value",
+      "unlinkDeletedIssue": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/jira.server": {
+    "default": false,
+    "names": {
+      "getJiraClient": "value",
+      "getJiraIssueFromExternalId": "value",
+      "TiptapDocument": "type",
+      "tiptapToAdf": "value",
+      "unlinkActionFromJiraIssue": "value",
+      "getCompanyEmployees": "value",
+      "exchangeCodeForTokens": "value",
+      "getAccessibleResources": "value",
+      "verifyJiraWebhook": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/linear.server": {
+    "default": false,
+    "names": {
+      "getLinearClient": "value",
+      "getLinearIssueFromExternalId": "value",
+      "unlinkActionFromLinearIssue": "value",
+      "getCompanyEmployees": "value",
+      "verifyLinearWebhook": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/slack.server": {
+    "default": false,
+    "names": {
+      "createIssueSlackThread": "value",
+      "getCarbonEmployeeFromSlackId": "value",
+      "getSlackWorkspace": "value",
+      "AmbiguousSlackWorkspaceError": "value",
+      "createSlackWebClient": "value",
+      "getSlackWorkspaceByTeamId": "value",
+      "getSlackUserIdByCarbonId": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/sso.server": {
+    "default": false,
+    "names": {
+      "emailDomain": "value",
+      "getSsoAwareInviteLink": "value",
+      "getSsoConnection": "value",
+      "getSsoConnectionByDomain": "value",
+      "isSsoEnabled": "value",
+      "mergeInvitePermissions": "value",
+      "seedSsoIdentityForUser": "value",
+      "uncoveredSsoDomainError": "value",
+      "deleteJitSsoUser": "value",
+      "getSsoConnectionByProviderId": "value",
+      "getSsoProviderIdFromSession": "value",
+      "isSsoRequiredForEmail": "value",
+      "linkSsoIdentityToUser": "value",
+      "migrateUserToSso": "value",
+      "getSamlSpUrls": "value",
+      "getSsoDomains": "value",
+      "getTxtRecord": "value",
+      "addSsoDomain": "value",
+      "deactivateSsoConnection": "value",
+      "removeSsoDomain": "value",
+      "updateSsoRequireSso": "value",
+      "upsertSsoConnection": "value",
+      "verifySsoDomain": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/workflows": {
+    "default": false,
+    "names": {
+      "WorkflowNode": "type",
+      "WorkflowIssue": "type",
+      "fieldNotices": "value",
+      "referenceIssues": "value",
+      "ValueType": "type",
+      "WorkflowNodeType": "type",
+      "WorkflowCatalog": "type",
+      "buildCatalogOverlay": "value",
+      "CUSTOM_FIELD_PREFIX": "value",
+      "createWorkflowCatalog": "value",
+      "parseCustomFieldEventId": "value",
+      "Clause": "type",
+      "expectedClauseRightType": "value",
+      "operatorsForType": "value",
+      "slugifyNodeName": "value",
+      "ValueOrRef": "type",
+      "isMultiSelect": "value",
+      "MAX_LIST_ITEMS": "value",
+      "WORKFLOW_ACTION_CATALOG": "value",
+      "WORKFLOW_ENTITY_REGISTRY": "value",
+      "WORKFLOW_OPERATION_CATALOG": "value",
+      "ConditionPath": "type",
+      "DataOperation": "type",
+      "OperationCard": "type",
+      "cardsOf": "value",
+      "DATA_OPERATIONS": "value",
+      "foldOperationTypes": "value",
+      "operationsFor": "value",
+      "truncateStarvedCards": "value",
+      "INTEGRATION_CONNECTION_INPUT": "value",
+      "integrationAppLabelKey": "value",
+      "integrationStepId": "value",
+      "WORKFLOW_INTEGRATION_CATALOG": "value",
+      "LookupMatch": "type",
+      "REGISTRY_ENTRIES": "value",
+      "AvailableVariable": "type",
+      "CatalogInput": "type",
+      "Origin": "type",
+      "Schedule": "type",
+      "customFieldEventId": "value",
+      "ENTITY_BY_TABLE": "value",
+      "WORKFLOW_EVENTS": "value",
+      "OptionsSource": "type",
+      "PairEntry": "type",
+      "ItemRef": "type",
+      "VariableRef": "type",
+      "PairValue": "type",
+      "createFixtureCatalog": "value",
+      "t": "value",
+      "TemplatePart": "type",
+      "canAssign": "value",
+      "rendersAsText": "value",
+      "NODE_KINDS": "value",
+      "nodeSchema": "value",
+      "workflowDefinitionSchema": "value",
+      "WorkflowDefinition": "type",
+      "CURRENT_DEFINITION_FORMAT_VERSION": "value",
+      "nextNodeName": "value",
+      "FAILURE_HANDLE": "value",
+      "WorkflowNotice": "type",
+      "getNodeHandles": "value",
+      "DEFAULT_HANDLE": "value",
+      "SUCCESS_HANDLE": "value",
+      "REFERENCE_ISSUE_CODES": "value",
+      "BatchPlan": "type",
+      "uniqueNodeName": "value",
+      "availableVariables": "value",
+      "batchPlan": "value",
+      "createContext": "value",
+      "variablesFromHandle": "value",
+      "ClauseEvaluation": "type",
+      "ConditionNode": "type",
+      "NodeDetail": "type",
+      "CardRefusal": "type",
+      "readWorkflowVersion": "value",
+      "topologicalNodeOrder": "value",
+      "CompanyLock": "type",
+      "syncWorkflowTriggers": "value",
+      "validateDefinition": "value",
+      "eventGate": "value",
+      "RunTrigger": "type",
+      "runTriggerSchema": "value",
+      "entityValue": "value",
+      "primitiveValue": "value",
+      "ActionOutcome": "type",
+      "RuntimeValue": "type",
+      "listValue": "value",
+      "WORKFLOW_OPERATIONS": "value",
+      "fromColumn": "value",
+      "nullValue": "value",
+      "OperationDeclarationLike": "type",
+      "OperationOutcome": "type",
+      "SearchCriterion": "type",
+      "WORKFLOW_ENTITIES": "value",
+      "isNull": "value",
+      "SearchOutcome": "type",
+      "getActionRoute": "value",
+      "WorkflowServices": "type",
+      "CatalogAction": "type",
+      "pairsValue": "value",
+      "RuntimeContext": "type",
+      "resolveRef": "value",
+      "batchCandidates": "value",
+      "CustomFieldDef": "type",
+      "executorFor": "value",
+      "itemKeyFor": "value",
+      "NodeResult": "type",
+      "planBatch": "value",
+      "resolveValue": "value",
+      "EntityLoader": "type",
+      "gatePages": "value",
+      "WorkflowEdge": "type",
+      "TriggerNode": "type",
+      "ActionInputLike": "type",
+      "IntegrationDeclarationLike": "type",
+      "fromJson": "value",
+      "MAX_CHAIN_DEPTH": "value",
+      "findTriggerSchedule": "value",
+      "nextRunAfter": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/workflows/help": {
+    "default": false,
+    "names": {
+      "WORKFLOW_FIELD_HELP": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/workflows/labels": {
+    "default": false,
+    "names": {
+      "WORKFLOW_LABELS": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/workflows.server": {
+    "default": false,
+    "names": {
+      "requireWorkflowsEntitlement": "value",
+      "workflowsEnabledForCompany": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/mount.server": {
+    "default": false,
+    "names": {
+      "getMountIntegration": "value",
+      "describePublishForNotification": "value",
+      "MOUNT_ENTITY_TYPES": "value",
+      "MOUNT_INTEGRATION_ID": "value",
+      "MOUNT_PUBLISH_MAX_BATCHES": "value",
+      "MountEntityType": "type",
+      "MountPublishRecord": "type",
+      "markMountPublishFailed": "value",
+      "runMountPublishBatch": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/quickbooks/hooks.server": {
+    "default": false,
+    "names": {
+      "quickbooksOnInstall": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/ramp/hooks.server": {
+    "default": false,
+    "names": {
+      "rampOnInstall": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/xero/hooks.server": {
+    "default": false,
+    "names": {
+      "xeroOnInstall": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/mcp.server": {
+    "default": false,
+    "names": {
+      "serveMcpRequest": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/integrations/secrets": {
+    "default": false,
+    "names": {
+      "getWebhookSigningSecret": "value",
+      "resolveIntegrationSecrets": "value",
+      "getPath": "value",
+      "patchIntegrationState": "value",
+      "SECRET_KEYS": "value",
+      "WEBHOOK_SIGNING_SECRET_KEY": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/sense/webhook": {
+    "default": false,
+    "names": {
+      "readSenseEvent": "value",
+      "verifySenseWebhook": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/stripe-connect.server": {
+    "default": false,
+    "names": {
+      "getStripeInvoiceIdForCharge": "value",
+      "recordStripeConnectPayment": "value",
+      "voidStripeConnectPayment": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/contract-financing": {
+    "default": false,
+    "names": {
+      "FinancingOverride": "type",
+      "SF1443_LINE_LABELS": "value",
+      "SF1443_WHOLE_DOLLAR_SCALE": "value",
+      "Sf1443Line": "type",
+      "financingApproveValidator": "value",
+      "financingOverrideValidator": "value",
+      "contractFinancingRateValidator": "value",
+      "contractFinancingTermsValidator": "value",
+      "financingRequestValidator": "value",
+      "pbpEventCompleteValidator": "value",
+      "pbpEventValidator": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/sales/ui/Contracts/ContractFinancingRequest": {
+    "default": true,
+    "names": {},
+    "ns": false
+  },
+  "apps/erp/app/modules/sales/ui/Contracts/ContractFinancing": {
+    "default": true,
+    "names": {},
+    "ns": false
+  },
+  "apps/erp/app/modules/production/ui/MachineTime/machine-time-suggestions": {
+    "default": false,
+    "names": {
+      "suggestMachineTimeOperations": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/production/ui/MachineTime/MachineTimeDrawer": {
+    "default": true,
+    "names": {},
+    "ns": false
+  },
+  "apps/erp/app/modules/production/ui/MachineTime/MachineTimeTable": {
+    "default": true,
+    "names": {},
+    "ns": false
+  },
+  "apps/erp/app/modules/production/ui/MachineTime/MachineTimeUpgradeOverlay": {
+    "default": true,
+    "names": {},
+    "ns": false
+  },
+  "apps/erp/app/modules/projects/ui/Costs/ProjectEarnedValue": {
+    "default": true,
+    "names": {
+      "EarnedValueData": "type",
+      "EarnedValuePeriodOption": "type"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/accounting/ui/RevenueRecognition/ProjectRevenueProgress": {
+    "default": true,
+    "names": {},
+    "ns": false
+  },
+  "@tanmax/plataforma/customer-portals.server": {
+    "default": false,
+    "names": {
+      "upsertCustomerPortal": "value",
+      "deleteCustomerPortal": "value"
+    },
+    "ns": false
+  },
+  "apps/erp/app/modules/settings/ui/Integrations/OeeDevices": {
+    "default": false,
+    "names": {
+      "OeeDevices": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/webhooks.server": {
+    "default": false,
+    "names": {
+      "upsertWebhook": "value",
+      "deleteWebhook": "value",
+      "revealWebhookSigningSecret": "value",
+      "rotateWebhookSigningSecret": "value",
+      "getWebhookSigningSecret": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/email/delivery": {
+    "default": false,
+    "names": {
+      "companyMailRoute": "value",
+      "companyTransport": "value",
+      "Email": "value",
+      "picksCredentialFreeEmail": "value",
+      "sharedMailHeaders": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/ramp/entities": {
+    "default": false,
+    "names": {
+      "rampSyncerRegistry": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/paperless-parts": {
+    "default": false,
+    "names": {
+      "getCarbonOrderStatus": "value",
+      "getCustomerIdAndContactId": "value",
+      "getCustomerLocationIds": "value",
+      "getEmployeeAndSalesPersonId": "value",
+      "getOrderLocationId": "value",
+      "getPaperlessParts": "value",
+      "insertOrderLines": "value",
+      "insertQuoteLines": "value",
+      "OrderSchema": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/slack/messages": {
+    "default": false,
+    "names": {
+      "DocumentType": "type",
+      "formatAssignmentUpdate": "value",
+      "formatDocumentCreated": "value",
+      "formatStatusUpdate": "value",
+      "formatTaskUpdate": "value",
+      "IssueAssignmentUpdate": "type",
+      "IssueStatusUpdate": "type",
+      "IssueTaskUpdate": "type",
+      "NonConformanceData": "type"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/email-notifications.server": {
+    "default": false,
+    "names": {
+      "emailNotificationsEnabled": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/backups.server": {
+    "default": false,
+    "names": {
+      "requireBackupsEntitlement": "value"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/integrations/pieces": {
+    "default": false,
+    "names": {
+      "ActivepiecesPiece": "type"
+    },
+    "ns": false
+  },
+  "@tanmax/plataforma/pegging": {
+    "default": false,
+    "names": {
+      "WriteGroupPegs": "type",
+      "GroupPegInput": "type",
+      "PegDemand": "type",
+      "PegDemandSourceType": "type",
+      "PegSupply": "type",
+      "PegPriorityRule": "type",
+      "MemberMove": "type",
+      "MemberPosition": "type",
+      "proposeMemberMoves": "value",
+      "memberPositionsOf": "value",
+      "applyMemberMoves": "value"
+    },
+    "ns": true
+  }
+}

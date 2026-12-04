@@ -1,0 +1,174 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Carbon (github.com/crbnos/carbon). Modified or adapted versions of this file,
+// including ports, remain AGPLv3; serving them over a network requires releasing their source.
+
+import { useLingui } from "@lingui/react/macro";
+import {
+  LuBan,
+  LuFolderKanban,
+  LuGlobe,
+  LuKeyRound,
+  LuList,
+  LuPercent,
+  LuSend,
+  LuSection,
+  LuShapes,
+  LuShieldCheck,
+  LuSquareUser,
+  LuStar,
+  LuUndo2
+} from "react-icons/lu";
+import {
+  RiProgress2Line,
+  RiProgress4Line,
+  RiProgress8Line
+} from "react-icons/ri";
+import { usePermissions } from "~/hooks";
+import { useSavedViews } from "~/hooks/useSavedViews";
+import type { AuthenticatedRouteGroup } from "~/types";
+import { visibleGroups } from "~/utils/nav";
+import { path } from "~/utils/path";
+
+export default function useSalesSubmodules() {
+  const { t } = useLingui();
+  const permissions = usePermissions();
+  const { addSavedViewsToRoutes } = useSavedViews();
+  const salesRoutes: AuthenticatedRouteGroup[] = [
+    {
+      name: t`Customers`,
+      routes: [
+        {
+          name: t`Customers`,
+          to: path.to.customers,
+          icon: <LuSquareUser />,
+          table: "customer"
+        },
+        {
+          name: t({ message: "Portals", context: "menu" }),
+          to: path.to.customerPortals,
+          icon: <LuGlobe />
+        }
+      ]
+    },
+    {
+      name: t`Orders`,
+      routes: [
+        {
+          name: t({ message: "Sales Orders", context: "menu" }),
+          to: path.to.salesOrders,
+          icon: <RiProgress8Line />,
+          table: "salesOrder"
+        },
+        {
+          name: t({ message: "Send to SAE", context: "menu" }),
+          to: path.to.saeWorkList,
+          icon: <LuSend />
+        },
+        {
+          name: t`Returns`,
+          to: path.to.salesReturnOrders,
+          icon: <LuUndo2 />,
+          table: "salesReturnOrder"
+        }
+      ]
+    },
+    {
+      name: t`Quoting`,
+      routes: [
+        {
+          name: t({ message: "RFQs", context: "menu" }),
+          to: path.to.salesRfqs,
+          icon: <RiProgress2Line />,
+          table: "salesRfq"
+        },
+        {
+          name: t`Quotes`,
+          to: path.to.quotes,
+          icon: <RiProgress4Line />,
+          table: "quote"
+        },
+        {
+          name: t({ message: "SAE", context: "menu" }),
+          to: path.to.quotesSae,
+          icon: <RiProgress4Line />,
+          table: "quote"
+        }
+      ]
+    },
+    {
+      name: t`Agreements`,
+      routes: [
+        {
+          name: t`Service Contracts`,
+          to: path.to.contracts,
+          icon: <LuSection />,
+          table: "customerContract"
+        },
+        {
+          name: t`Project Contracts`,
+          to: path.to.projectContracts,
+          icon: <LuFolderKanban />,
+          table: "customerContract"
+        },
+        {
+          name: t`Rental Agreements`,
+          to: path.to.rentalAgreements,
+          icon: <LuKeyRound />,
+          table: "rentalAgreement"
+        }
+      ]
+    },
+    {
+      name: t`Pricing`,
+      routes: [
+        {
+          name: t`Price Lists`,
+          to: path.to.salesPriceList,
+          icon: <LuList />
+        },
+        {
+          name: t`Pricing Rules`,
+          to: path.to.salesPricingRules,
+          icon: <LuPercent />
+        }
+      ]
+    },
+    {
+      name: t`Configure`,
+      routes: [
+        {
+          name: t`Sales Rules`,
+          to: path.to.salesRules,
+          icon: <LuShieldCheck />
+        },
+        {
+          name: t`No Quote Reasons`,
+          to: path.to.noQuoteReasons,
+          icon: <LuBan />
+        },
+        {
+          name: t`Return Reasons`,
+          to: path.to.returnReasons,
+          icon: <LuUndo2 />
+        },
+        {
+          name: t({ message: "Statuses", context: "menu" }),
+          to: path.to.customerStatuses,
+          icon: <LuStar />
+        },
+        {
+          name: t`Types`,
+          to: path.to.customerTypes,
+          icon: <LuShapes />
+        }
+      ]
+    }
+  ];
+
+  return {
+    groups: visibleGroups(salesRoutes, permissions).map((group) => ({
+      ...group,
+      routes: group.routes.map(addSavedViewsToRoutes)
+    }))
+  };
+}

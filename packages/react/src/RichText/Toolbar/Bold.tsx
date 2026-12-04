@@ -1,0 +1,23 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Carbon (github.com/crbnos/carbon). Modified or adapted versions of this file,
+// including ports, remain AGPLv3; serving them over a network requires releasing their source.
+
+import { useLingui } from "@lingui/react/macro";
+import { BsTypeBold } from "react-icons/bs";
+import type { EditorComponent } from "../types";
+import ToolbarButton from "./ToolbarButton";
+
+const Bold: EditorComponent = ({ editor }) => {
+  const { t } = useLingui();
+  return (
+    <ToolbarButton
+      label={t`Bold`}
+      onClick={() => editor.chain().focus().toggleBold().run()}
+      isActive={editor.isActive("bold")}
+      icon={<BsTypeBold />}
+      disabled={!editor.isEditable}
+    />
+  );
+};
+
+export default Bold;

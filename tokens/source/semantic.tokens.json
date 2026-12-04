@@ -1,0 +1,153 @@
+{
+  "$description": "Workspace semantic tokens — Lightfield-measured achromatic grammar, black chrome and isolated Tanmax product accent. Light-first V1.",
+  "color": {
+    "shared": {
+      "text": {
+        "inverse": { "$value": "{color.ink.0}", "$type": "color" },
+        "on-brand": { "$value": "{color.ink.0}", "$type": "color" }
+      },
+      "brand": {
+        "accent": { "$value": "{color.tanmax.500}", "$type": "color" },
+        "accent-hover": { "$value": "{color.tanmax.600}", "$type": "color" },
+        "accent-foreground": { "$value": "{color.ink.0}", "$type": "color" }
+      },
+      "action": {
+        "cta": { "$value": "{color.ink.900}", "$type": "color" },
+        "cta-hover": { "$value": "{color.ink.800}", "$type": "color" },
+        "cta-text": { "$value": "{color.ink.0}", "$type": "color" }
+      },
+      "status": {
+        "success": { "$value": "{color.status.success}", "$type": "color" },
+        "success-fg": {
+          "$value": "{color.status.success-fg}",
+          "$type": "color"
+        },
+        "warning": { "$value": "{color.status.warning}", "$type": "color" },
+        "warning-fg": {
+          "$value": "{color.status.warning-fg}",
+          "$type": "color"
+        },
+        "info": { "$value": "{color.status.info}", "$type": "color" },
+        "info-fg": { "$value": "{color.status.info-fg}", "$type": "color" },
+        "destructive": {
+          "$value": "{color.status.destructive}",
+          "$type": "color"
+        },
+        "destructive-fg": {
+          "$value": "{color.status.destructive-fg}",
+          "$type": "color"
+        }
+      },
+      "focus": {
+        "ring": { "$value": "{color.ink.900}", "$type": "color" }
+      }
+    },
+    "light": {
+      "bg": {
+        "page": { "$value": "oklch(0.9851 0 0)", "$type": "color" },
+        "soft": { "$value": "oklch(0.9702 0 0)", "$type": "color" },
+        "card": { "$value": "{color.ink.0}", "$type": "color" }
+      },
+      "surface": {
+        "canvas": { "$value": "oklch(0.9851 0 0)", "$type": "color" },
+        "panel": { "$value": "{color.ink.0}", "$type": "color" },
+        "panel-muted": { "$value": "oklch(0.9702 0 0)", "$type": "color" },
+        "emphasis": { "$value": "oklch(0 0 0 / 4%)", "$type": "color" },
+        "overlay": { "$value": "rgba(255, 255, 255, 0.92)", "$type": "color" }
+      },
+      "text": {
+        "strong": { "$value": "oklch(0 0 0 / 85%)", "$type": "color" },
+        "base": { "$value": "oklch(0 0 0 / 75%)", "$type": "color" },
+        "muted": { "$value": "oklch(0 0 0 / 60%)", "$type": "color" },
+        "subtle": { "$value": "oklch(0 0 0 / 50%)", "$type": "color" }
+      },
+      "border": {
+        "default": { "$value": "oklch(0 0 0 / 6%)", "$type": "color" },
+        "strong": { "$value": "oklch(0 0 0 / 12%)", "$type": "color" },
+        "input": { "$value": "oklch(0 0 0 / 12%)", "$type": "color" },
+        "subtle": { "$value": "oklch(0 0 0 / 6%)", "$type": "color" }
+      },
+      "sidebar": {
+        "surface": { "$value": "oklch(0.9702 0 0)", "$type": "color" },
+        "foreground": { "$value": "{color.ink.900}", "$type": "color" },
+        "accent": { "$value": "oklch(0 0 0 / 4%)", "$type": "color" },
+        "accent-foreground": { "$value": "{color.ink.900}", "$type": "color" }
+      },
+      "status": {
+        "success-bg": {
+          "$value": "{color.status.success-bg-light}",
+          "$type": "color"
+        },
+        "warning-bg": {
+          "$value": "{color.status.warning-bg-light}",
+          "$type": "color"
+        },
+        "info-bg": {
+          "$value": "{color.status.info-bg-light}",
+          "$type": "color"
+        },
+        "destructive-bg": {
+          "$value": "{color.status.destructive-bg-light}",
+          "$type": "color"
+        }
+      }
+    },
+    "dark": {
+      "bg": {
+        "page": { "$value": "oklch(0.16 0 0)", "$type": "color" },
+        "soft": { "$value": "oklch(0.2 0 0)", "$type": "color" },
+        "card": { "$value": "oklch(0.18 0 0)", "$type": "color" }
+      },
+      "surface": {
+        "canvas": { "$value": "oklch(0.16 0 0)", "$type": "color" },
+        "panel": { "$value": "oklch(0.18 0 0)", "$type": "color" },
+        "panel-muted": { "$value": "oklch(0.22 0 0)", "$type": "color" },
+        "emphasis": { "$value": "oklch(1 0 0 / 8%)", "$type": "color" },
+        "overlay": { "$value": "oklch(0.16 0 0 / 92%)", "$type": "color" }
+      },
+      "text": {
+        "strong": { "$value": "oklch(1 0 0 / 90%)", "$type": "color" },
+        "base": { "$value": "oklch(1 0 0 / 72%)", "$type": "color" },
+        "muted": { "$value": "oklch(1 0 0 / 54%)", "$type": "color" },
+        "subtle": { "$value": "oklch(1 0 0 / 38%)", "$type": "color" }
+      },
+      "border": {
+        "default": { "$value": "oklch(1 0 0 / 12%)", "$type": "color" },
+        "strong": { "$value": "oklch(1 0 0 / 22%)", "$type": "color" },
+        "input": { "$value": "oklch(1 0 0 / 17%)", "$type": "color" },
+        "subtle": { "$value": "oklch(1 0 0 / 7%)", "$type": "color" }
+      },
+      "sidebar": {
+        "surface": { "$value": "oklch(0.16 0 0)", "$type": "color" },
+        "foreground": { "$value": "oklch(1 0 0 / 90%)", "$type": "color" },
+        "accent": { "$value": "oklch(1 0 0 / 8%)", "$type": "color" },
+        "accent-foreground": {
+          "$value": "oklch(1 0 0 / 90%)",
+          "$type": "color"
+        }
+      },
+      "status": {
+        "success-fg": { "$value": "#4ade80", "$type": "color" },
+        "warning-fg": { "$value": "#fbbf24", "$type": "color" },
+        "info-fg": { "$value": "#38bdf8", "$type": "color" },
+        "destructive-fg": { "$value": "#f87171", "$type": "color" },
+        "success-bg": {
+          "$value": "{color.status.success-bg-dark}",
+          "$type": "color"
+        },
+        "warning-bg": {
+          "$value": "{color.status.warning-bg-dark}",
+          "$type": "color"
+        },
+        "info-bg": {
+          "$value": "{color.status.info-bg-dark}",
+          "$type": "color"
+        },
+        "destructive-bg": {
+          "$value": "{color.status.destructive-bg-dark}",
+          "$type": "color"
+        }
+      }
+    }
+  }
+}

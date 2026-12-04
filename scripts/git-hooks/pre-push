@@ -1,0 +1,28 @@
+#!/bin/sh
+# Typecheck apps/erp and apps/mes once per push, for the apps the pushed commits touch.
+# pre-commit defers them here: each checks the whole app (one line in erp: 342 s, 6.5 GB on
+# the VPS, 2026-12-01). Through `heavy` when present (VPS-wide slots, low priority).
+# Skip with CARBON_SKIP_APP_TYPECHECK=1 git push ...
+set -e
+[ -n "$CARBON_SKIP_APP_TYPECHECK" ] && exit 0
+zero=0000000000000000000000000000000000000000
+apps=""
+while read -r _local_ref local_sha _remote_ref remote_sha; do
+    [ "$local_sha" = "$zero" ] && continue
+    if [ "$remote_sha" = "$zero" ]; then
+        base=$(git merge-base "$local_sha" origin/main 2>/dev/null || true)
+        files=$( [ -n "$base" ] && git diff --name-only "$base" "$local_sha" -- '*.ts' '*.tsx' || echo "apps/erp/x.ts apps/mes/x.ts")
+    else
+        files=$(git diff --name-only "$remote_sha" "$local_sha" -- '*.ts' '*.tsx')
+    fi
+    apps="$apps $(printf '%s\n' $files | sed -nE 's#^(apps/(erp|mes))/.*#\1#p')"
+done
+run() { if command -v heavy >/dev/null 2>&1; then heavy "$@"; else "$@"; fi; }
+for app in $(printf '%s\n' $apps | sort -u); do
+    echo "Typecheck $app (pre-push)..."
+    if ! run pnpm --silent --dir "$app" run typecheck --singleThreaded --checkers 1; then
+        echo "Push blocked: typecheck failed in $app"
+        echo "Skip it with: CARBON_SKIP_APP_TYPECHECK=1 git push ..."
+        exit 1
+    fi
+done

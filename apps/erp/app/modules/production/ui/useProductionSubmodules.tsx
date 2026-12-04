@@ -1,0 +1,159 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+// Carbon (github.com/crbnos/carbon). Modified or adapted versions of this file,
+// including ports, remain AGPLv3; serving them over a network requires releasing their source.
+
+import { useLingui } from "@lingui/react/macro";
+import { getIntegrationIdsByRole } from "@tanmax/plataforma";
+import {
+  LuChartBarBig,
+  LuChartCandlestick,
+  LuChartLine,
+  LuCirclePlay,
+  LuLayers,
+  LuListChecks,
+  LuListTodo,
+  LuSquareChartGantt,
+  LuSquareKanban,
+  LuStepForward,
+  LuTimerOff,
+  LuTrash,
+  LuTruck
+} from "react-icons/lu";
+import { GroupedContentSidebar } from "~/components/Layout";
+import { usePermissions } from "~/hooks";
+import { useIntegrations } from "~/hooks/useIntegrations";
+import { useSavedViews } from "~/hooks/useSavedViews";
+import type { AuthenticatedRouteGroup } from "~/types";
+import { visibleGroups } from "~/utils/nav";
+import { path } from "~/utils/path";
+
+export default function useProductionSubmodules() {
+  const { t } = useLingui();
+  const permissions = usePermissions();
+  // Unattributed Time only exists once an OEE provider is reporting machines.
+  const integrations = useIntegrations();
+  const oeeIntegrationIds = new Set<string>(getIntegrationIdsByRole("oee"));
+  const hasOeeProvider = integrations.list.some(
+    (integration) =>
+      integration.active &&
+      integration.id !== null &&
+      oeeIntegrationIds.has(integration.id)
+  );
+
+  const productionRoutes: AuthenticatedRouteGroup[] = [
+    {
+      name: t`Production`,
+      routes: [
+        {
+          name: t({ message: "Jobs", context: "production menu" }),
+          to: path.to.jobs,
+          icon: <LuCirclePlay />,
+          table: "job"
+        },
+        {
+          name: t`Batches`,
+          to: path.to.operationBatches,
+          icon: <LuLayers />,
+          table: "jobOperationBatch"
+        },
+        {
+          name: t`Time Analysis`,
+          to: path.to.timeAnalysis,
+          icon: <LuChartCandlestick />
+        },
+        ...(hasOeeProvider
+          ? [
+              {
+                name: t`Unattributed Time`,
+                to: path.to.unattributedMachineTimes,
+                icon: <LuTimerOff />
+              }
+            ]
+          : [])
+      ]
+    },
+    {
+      name: t`Planning`,
+      routes: [
+        {
+          name: t`Demand Forecasts`,
+          to: path.to.demandProjections,
+          icon: <LuChartLine />,
+          table: "demand-projection"
+        },
+        {
+          name: t`Material Planning`,
+          to: path.to.productionPlanning,
+          icon: <LuListTodo />,
+          table: "production-planning"
+        },
+        {
+          name: t`Resource Planning`,
+          to: path.to.priorityPeople,
+          icon: <LuChartBarBig />
+        }
+      ]
+    },
+    {
+      name: t`Scheduling`,
+      routes: [
+        {
+          name: t`Forecast`,
+          to: path.to.scheduleForecast,
+          icon: <LuSquareChartGantt />
+        },
+        {
+          name: t`Priorities`,
+          to: path.to.priorityDates,
+          icon: <LuSquareKanban />
+        },
+        {
+          name: t`Outbound`,
+          to: path.to.scheduleOutbound,
+          icon: <LuTruck />
+        }
+      ]
+    },
+    {
+      name: t`Work Instructions`,
+      routes: [
+        {
+          name: t`Assemblies`,
+          to: path.to.assemblyInstructions,
+          icon: <LuStepForward />
+        },
+        {
+          name: t`Procedures`,
+          to: path.to.procedures,
+          icon: <LuListChecks />,
+          table: "procedure"
+        }
+      ]
+    },
+    {
+      name: t`Configure`,
+      routes: [
+        {
+          name: t`Scrap Reasons`,
+          to: path.to.scrapReasons,
+          icon: <LuTrash />
+        }
+      ]
+    }
+  ];
+  const { addSavedViewsToRoutes } = useSavedViews();
+
+  return {
+    groups: visibleGroups(productionRoutes, permissions).map((group) => ({
+      ...group,
+      routes: group.routes.map(addSavedViewsToRoutes)
+    }))
+  };
+}
+
+/** The module sidebar for its boards outside the module layout
+ *  (`handle.boardSidebar`): the phone switcher, and the desktop sidebar when shown. */
+export function ProductionSections() {
+  const { groups } = useProductionSubmodules();
+  return <GroupedContentSidebar groups={groups} />;
+}
